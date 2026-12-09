@@ -77,56 +77,167 @@ def log_axis(ax, ticks):
 
 # ============================================================================ figures
 def fig_arch():
-    """Architecture of the proposed method (edge agents, shared gateway, cloud twin, price)."""
+    """Architecture of the proposed method (edge agents, shared gateway, cloud twin, price).
+
+    Every box is sized from the measured extent of its own text, and the layout is checked
+    before saving: no text may cross its box, no label may cross a column boundary, and no
+    two labels may overlap.
+    """
     from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
-    fig, ax = plt.subplots(figsize=(3.5, 3.0))
-    ax.set_xlim(0, 100)
-    ax.set_ylim(2, 78)
-    ax.axis("off")
+    W_IN = 3.5                      # one IEEE column
     FILL = {"A": "#d6f2e7", "B": "#fbecc6", "C": "#e3dff8", "n": "#f3f3f3"}
-    FS = 5.6
+    edge = [(r"sensor reading $x_s(t)$", "n"),
+            ("observation: reference state\n" r"+ A + B + $\log\lambda$", "n"),
+            ("C: two-head Q-network\n" r"$Q^c+\lambda Q^v$ $\rightarrow$ send / hold", "C"),
+            ("A: mirrored twin\n(same predictor as cloud)", "A")]
+    cloud = [("B: shared ingestion gateway\n" r"FIFO, capacity $\mu$, buffer $B$", "B"),
+             ("A: digital twin\n(damped-trend predictor)", "A"),
+             (r"C: fleet price $\lambda$" "\n" r"(validated $\lambda^\star$" "\nor online controller)", "C")]
+    notes = {"ack": "ack: backlog $W$,\nlatency, twin state", "update": r"update $(x, b)$",
+             "price": r"price $\lambda$", "mirror": "mirror deviation", "viol": "violation rate"}
 
-    def box(x, y, w, h, text, fc):
-        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.3,rounding_size=1.2",
-                                    fc=fc, ec=MUTED, lw=0.7))
-        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=FS, color=INK,
-                linespacing=1.2)
+    for fs in (5.8, 5.6, 5.4, 5.2, 5.0, 4.8):
+        fs_note, fs_title = fs - 0.6, fs + 0.6
+        fig = plt.figure(figsize=(W_IN, 3.2))
+        ax = fig.add_axes([0, 0, 1, 1])
+        ax.set_xlim(0, 100)
+        ax.set_ylim(0, 100 * 3.2 / W_IN)            # equal data units in x and y
+        ax.axis("off")
+        rnd = fig.canvas.get_renderer()
 
-    def arrow(p, q, color=INK):
+        def size(s, f, weight="normal"):
+            t = ax.text(0, 0, s, fontsize=f, fontweight=weight, ha="center", va="center", linespacing=1.2)
+            bb = t.get_window_extent(rnd).transformed(ax.transData.inverted())
+            t.remove()
+            return bb.width, bb.height
+
+        PX, PY, M, CP = 2.2, 1.6, 1.5, 2.2          # text padding, margin, container padding
+        we = max(size(s, fs)[0] for s, _ in edge) + 2 * PX
+        wc = max(size(s, fs)[0] for s, _ in cloud) + 2 * PX
+        gap = 100 - 2 * M - 4 * CP - we - wc        # space between the two columns
+        need = max(size(notes[k], fs_note)[0] for k in ("ack", "update", "price")) + 3
+        if gap >= need:
+            break
+        plt.close(fig)
+    else:
+        raise RuntimeError("architecture labels do not fit at any font size")
+
+    # ---- vertical layout, measured top-down in data units
+    th = size("Cloud", fs_title, "bold")[1]
+    he = [size(s, fs)[1] + 2 * PY for s, _ in edge]
+    hc = [size(s, fs)[1] + 2 * PY for s, _ in cloud]
+    note_h = size("mirror deviation", fs_note)[1]
+    gaps_e = [5.0, 5.0, note_h + 5.0]               # room for the label on the mirror arrow
+    top = M + CP + th + 2.5                         # first box top
+    y_e, y = [], top
+    for h, g in zip(he, gaps_e + [0]):
+        y_e.append(y)
+        y += h + g
+    bottom = y                                       # bottom of the last edge box
+    span_c = bottom - top - sum(hc)
+    gc = span_c / (len(hc) - 1)
+    y_c, y = [], top
+    for h in hc:
+        y_c.append(y)
+        y += h + gc
+    Ht = bottom + CP + M
+    fig.set_size_inches(W_IN, Ht * W_IN / 100)
+    ax.set_ylim(0, Ht)
+
+    def Y(v):                                        # top-down -> data
+        return Ht - v
+
+    xe0 = M + CP
+    xc0 = 100 - M - CP - wc
+    boxes, box_texts = {}, []
+
+    def box(key, x, ytop, w, h, s, fill):
+        ax.add_patch(FancyBboxPatch((x, Y(ytop + h)), w, h, boxstyle="round,pad=0,rounding_size=1.2",
+                                    fc=FILL[fill], ec=MUTED, lw=0.7, zorder=2))
+        t = ax.text(x + w / 2, Y(ytop + h / 2), s, ha="center", va="center", fontsize=fs, color=INK,
+                    linespacing=1.2, zorder=3)
+        boxes[key] = (x, Y(ytop + h), x + w, Y(ytop))     # x0, y0, x1, y1
+        box_texts.append((key, t))
+
+    for i, ((s, f), h) in enumerate(zip(edge, he)):
+        box(f"e{i}", xe0, y_e[i], we, h, s, f)
+    for i, ((s, f), h) in enumerate(zip(cloud, hc)):
+        box(f"c{i}", xc0, y_c[i], wc, h, s, f)
+
+    # ---- containers and titles
+    cont = {"edge": (M, Y(bottom + CP), M + we + 2 * CP, Y(M)),
+            "cloud": (xc0 - CP, Y(bottom + CP), 100 - M, Y(M))}
+    for k, (x0, y0, x1, y1) in cont.items():
+        ax.add_patch(FancyBboxPatch((x0, y0), x1 - x0, y1 - y0, boxstyle="round,pad=0,rounding_size=2",
+                                    fc="white", ec=MUTED, lw=0.7, ls="--", zorder=0))
+    ax.text((cont["edge"][0] + cont["edge"][2]) / 2, Y(M + CP + th / 2), r"Edge stream $s$  ($\times S$)",
+            ha="center", va="center", fontsize=fs_title, fontweight="bold", color=INK)
+    ax.text((cont["cloud"][0] + cont["cloud"][2]) / 2, Y(M + CP + th / 2), "Cloud",
+            ha="center", va="center", fontsize=fs_title, fontweight="bold", color=INK)
+
+    labels = []
+
+    def arrow(p, q, color=INK, note=None, t=0.5):
         ax.add_patch(FancyArrowPatch(p, q, arrowstyle="-|>", mutation_scale=6, lw=0.8, color=color,
-                                     shrinkA=0.5, shrinkB=0.5))
+                                     shrinkA=0.3, shrinkB=0.3, zorder=1))
+        if note:
+            x, y = p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])
+            lab = ax.text(x, y, notes[note], ha="center", va="center", fontsize=fs_note, color=MUTED,
+                          linespacing=1.15, zorder=4,
+                          bbox=dict(boxstyle="square,pad=0.15", fc="white", ec="none"))
+            labels.append((note, lab))
 
-    def note(x, y, text, ha="center"):
-        ax.text(x, y, text, ha=ha, va="center", fontsize=5.0, color=MUTED, linespacing=1.15)
+    def mid_x(k):
+        return (boxes[k][0] + boxes[k][2]) / 2
 
-    for x0, title in [(1, r"Edge stream $s$  ($\times S$)"), (61, "Cloud")]:
-        ax.add_patch(FancyBboxPatch((x0, 4), 38, 70, boxstyle="round,pad=0.3,rounding_size=2",
-                                    fc="white", ec=MUTED, lw=0.7, ls="--"))
-        ax.text(x0 + 19, 71.5, title, ha="center", va="center", fontsize=6.3, fontweight="bold", color=INK)
-    # edge column
-    box(4, 61, 32, 6, r"sensor reading $x_s(t)$", FILL["n"])
-    box(4, 45, 32, 11, "observation\nreference state + A + B\n" r"+ $\log\lambda$", FILL["n"])
-    box(4, 29, 32, 10, "C: two-head Q-net\n" r"$Q^c+\lambda Q^v\ \rightarrow$ send / hold", FILL["C"])
-    box(4, 8, 32, 10, "A: mirrored twin\n(same predictor)", FILL["A"])
-    arrow((20, 61), (20, 56.4))
-    arrow((20, 45), (20, 39.4))
-    arrow((20, 18.4), (20, 28.6), MUTED)
-    note(21.5, 23.5, "mirror deviation", ha="left")
+    def frac_y(k, f):                                # f=0 bottom, 1 top of a box
+        return boxes[k][1] + f * (boxes[k][3] - boxes[k][1])
+
+    # edge column (data flow downwards, mirror deviation upwards)
+    arrow((mid_x("e0"), boxes["e0"][1]), (mid_x("e1"), boxes["e1"][3]))
+    arrow((mid_x("e1"), boxes["e1"][1]), (mid_x("e2"), boxes["e2"][3]))
+    arrow((mid_x("e3"), boxes["e3"][3]), (mid_x("e2"), boxes["e2"][1]), note="mirror")
     # cloud column
-    box(64, 54, 32, 12, "B: shared ingestion\ngateway (FIFO)\n" r"capacity $\mu$, buffer $B$", FILL["B"])
-    box(64, 32, 32, 11, "A: digital twin\n(damped trend)", FILL["A"])
-    box(64, 8, 32, 11, r"C: fleet price $\lambda$" "\n" r"(validated $\lambda^\star$" "\nor online controller)",
-        FILL["C"])
-    arrow((80, 54), (80, 43.4))
-    arrow((80, 32), (80, 19.4))
-    note(81.5, 25.5, "violation\nrate", ha="left")
-    # edge <-> cloud
-    arrow((63.6, 62), (36.4, 54), MUTED)
-    note(50, 66.5, "ack: backlog $W$,\nlatency, twin state")
-    arrow((36.4, 35), (63.6, 57))
-    note(53.5, 42, r"update $(x, b)$")
-    arrow((63.6, 13), (36.4, 31), MUTED)
-    note(46, 19, r"price $\lambda$")
+    arrow((mid_x("c0"), boxes["c0"][1]), (mid_x("c1"), boxes["c1"][3]))
+    arrow((mid_x("c1"), boxes["c1"][1]), (mid_x("c2"), boxes["c2"][3]), note="viol")
+    # edge <-> cloud: updates in black, acknowledgements and price in grey
+    xr, xl = boxes["e1"][2], boxes["c0"][0]
+    arrow((xl, frac_y("c0", 0.72)), (xr, frac_y("e1", 0.5)), color=MUTED, note="ack")
+    arrow((boxes["e2"][2], frac_y("e2", 0.72)), (xl, frac_y("c0", 0.28)), note="update")
+    arrow((boxes["c2"][0], frac_y("c2", 0.5)), (boxes["e2"][2], frac_y("e2", 0.28)), color=MUTED, note="price")
+
+    # ---- layout checks (window extents, so they hold for the saved figure)
+    fig.canvas.draw()
+    inv = ax.transData.inverted()
+
+    def ext(artist):
+        bb = artist.get_window_extent(rnd).transformed(inv)
+        return bb.x0, bb.y0, bb.x1, bb.y1
+
+    problems = []
+    for key, t in box_texts:
+        x0, y0, x1, y1 = ext(t)
+        b = boxes[key]
+        if x0 < b[0] + 0.5 or x1 > b[2] - 0.5 or y0 < b[1] + 0.3 or y1 > b[3] - 0.3:
+            problems.append(f"text overflows box {key}")
+    lab_ext = {k: ext(lab.get_bbox_patch()) for k, lab in labels}
+    for k in ("ack", "update", "price"):
+        x0, _, x1, _ = lab_ext[k]
+        if x0 < cont["edge"][2] or x1 > cont["cloud"][0]:
+            problems.append(f"label {k} crosses a column boundary")
+    for k, c in (("mirror", "edge"), ("viol", "cloud")):
+        x0, _, x1, _ = lab_ext[k]
+        if x0 < cont[c][0] or x1 > cont[c][2]:
+            problems.append(f"label {k} leaves its column")
+    keys = list(lab_ext)
+    for i in range(len(keys)):
+        for j in range(i + 1, len(keys)):
+            a, b = lab_ext[keys[i]], lab_ext[keys[j]]
+            if a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]:
+                problems.append(f"labels {keys[i]} and {keys[j]} overlap")
+    if problems:
+        plt.close(fig)
+        raise RuntimeError("fig_arch layout: " + "; ".join(problems))
     out(fig, "fig_arch")
 
 
