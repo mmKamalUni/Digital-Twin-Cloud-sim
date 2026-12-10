@@ -11,6 +11,8 @@ Outputs
 """
 from common import *  # noqa: F401,F403
 
+SEEDS = SEEDS3   # 3 seeds for this experiment
+
 from dtsync.env import EnvCfg
 
 WEIGHTS = [(0.6, 0.2, 0.2), (0.4, 0.4, 0.2), (0.5, 0.2, 0.3), (0.3, 0.3, 0.4), (0.2, 0.5, 0.3)]

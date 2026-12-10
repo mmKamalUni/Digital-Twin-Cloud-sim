@@ -406,6 +406,36 @@ def fig_rho():
     out(fig, "fig_rho")
 
 
+def fig_perstream():
+    """ECDF of per-stream SLA violation rates (does the fleet average hide badly served streams?)."""
+    d = csv("exp8_perstream_raw.csv")
+    if d is None:
+        return
+    fig, ax = plt.subplots(figsize=(3.5, 2.5))
+    show = ["Send-on-delta (1.0 eps)", "Dual-prediction DPS (1.0 eps)", "Congestion-adaptive DPS",
+            "DQN-ref (published setting)", "DQN-ref (retrained shared)", "Proposed (A+B+C)"]
+    for m in show:
+        v = np.sort(d.loc[d.method == m, "viol_pct"].to_numpy())
+        if not len(v):
+            continue
+        y = np.arange(1, len(v) + 1) / len(v) * 100
+        ls = ":" if "retrained" in m else "-"
+        ax.step(v, y, where="post", color=col(m), lw=1.4, ls=ls, label=m)
+    ax.axvline(100 * SLA_TARGET, color=MUTED, lw=0.9, ls="--")
+    ax.annotate("SLA target", (100 * SLA_TARGET, 92), xytext=(-3, 0), textcoords="offset points",
+                ha="right", fontsize=7, color=MUTED)
+    ax.set_xscale("symlog", linthresh=1.0)
+    ax.set_xlim(0, 1.15 * d["viol_pct"].max())
+    from matplotlib.ticker import FixedLocator, FuncFormatter
+    ax.xaxis.set_major_locator(FixedLocator([0, 1, 2, 5, 10, 20, 50]))
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
+    ax.set_xlabel("Per-stream SLA violations (% of slots)")
+    ax.set_ylabel("Streams (cumulative %)")
+    ax.set_ylim(0, 100)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2, fontsize=6.5)
+    out(fig, "fig_perstream")
+
+
 def fig_timeline():
     """Gateway backlog and fleet-wide violations around the largest test-split burst."""
     if not os.path.exists(os.path.join(RESULTS, "exp3_lambda_cal.json")):
@@ -499,6 +529,6 @@ def tables():
 
 if __name__ == "__main__":
     which = sys.argv[1:] or ["arch", "gap", "interference", "weights", "pareto", "ablation", "capacity", "rho",
-                             "timeline", "tables"]
+                             "perstream", "timeline", "tables"]
     for w in which:
         (tables if w == "tables" else globals()["fig_" + w])()

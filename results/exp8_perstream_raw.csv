@@ -1,0 +1,721 @@
+method,stream,group,viol_pct
+Send-on-delta (1.0 eps),0,temp,6.844444444444445
+Send-on-delta (1.0 eps),1,temp,8.144444444444444
+Send-on-delta (1.0 eps),2,temp,7.544444444444444
+Send-on-delta (1.0 eps),3,temp,6.755555555555555
+Send-on-delta (1.0 eps),4,temp,5.266666666666667
+Send-on-delta (1.0 eps),5,temp,4.1000000000000005
+Send-on-delta (1.0 eps),6,temp,6.2555555555555555
+Send-on-delta (1.0 eps),7,temp,7.344444444444445
+Send-on-delta (1.0 eps),8,temp,4.388888888888888
+Send-on-delta (1.0 eps),9,temp,3.0666666666666664
+Send-on-delta (1.0 eps),10,temp,3.6999999999999997
+Send-on-delta (1.0 eps),11,temp,1.1888888888888889
+Send-on-delta (1.0 eps),12,temp,3.6888888888888887
+Send-on-delta (1.0 eps),13,temp,4.688888888888889
+Send-on-delta (1.0 eps),14,temp,5.033333333333333
+Send-on-delta (1.0 eps),15,temp,7.455555555555556
+Send-on-delta (1.0 eps),16,temp,6.666666666666667
+Send-on-delta (1.0 eps),17,temp,7.1
+Send-on-delta (1.0 eps),18,temp,9.61111111111111
+Send-on-delta (1.0 eps),19,temp,7.655555555555556
+Send-on-delta (1.0 eps),20,temp,8.855555555555556
+Send-on-delta (1.0 eps),21,temp,7.966666666666667
+Send-on-delta (1.0 eps),22,temp,6.155555555555556
+Send-on-delta (1.0 eps),23,temp,8.722222222222223
+Send-on-delta (1.0 eps),24,temp,6.144444444444445
+Send-on-delta (1.0 eps),25,temp,5.7444444444444445
+Send-on-delta (1.0 eps),26,temp,7.5888888888888895
+Send-on-delta (1.0 eps),27,temp,4.277777777777778
+Send-on-delta (1.0 eps),28,temp,6.455555555555556
+Send-on-delta (1.0 eps),29,temp,7.055555555555555
+Send-on-delta (1.0 eps),30,temp,6.800000000000001
+Send-on-delta (1.0 eps),31,temp,7.9111111111111105
+Send-on-delta (1.0 eps),32,temp,7.422222222222222
+Send-on-delta (1.0 eps),33,temp,4.377777777777777
+Send-on-delta (1.0 eps),34,temp,4.644444444444444
+Send-on-delta (1.0 eps),35,temp,3.277777777777778
+Send-on-delta (1.0 eps),36,temp,3.811111111111111
+Send-on-delta (1.0 eps),37,temp,7.622222222222222
+Send-on-delta (1.0 eps),38,temp,5.722222222222222
+Send-on-delta (1.0 eps),39,temp,5.722222222222222
+Send-on-delta (1.0 eps),40,hum,5.7555555555555555
+Send-on-delta (1.0 eps),41,hum,7.711111111111111
+Send-on-delta (1.0 eps),42,hum,7.122222222222223
+Send-on-delta (1.0 eps),43,hum,4.0888888888888895
+Send-on-delta (1.0 eps),44,hum,4.111111111111112
+Send-on-delta (1.0 eps),45,hum,2.9000000000000004
+Send-on-delta (1.0 eps),46,hum,5.888888888888888
+Send-on-delta (1.0 eps),47,hum,6.177777777777778
+Send-on-delta (1.0 eps),48,hum,6.066666666666666
+Send-on-delta (1.0 eps),49,hum,5.322222222222222
+Send-on-delta (1.0 eps),50,hum,4.0888888888888895
+Send-on-delta (1.0 eps),51,hum,2.888888888888889
+Send-on-delta (1.0 eps),52,hum,4.666666666666667
+Send-on-delta (1.0 eps),53,hum,6.144444444444445
+Send-on-delta (1.0 eps),54,hum,5.433333333333333
+Send-on-delta (1.0 eps),55,hum,6.655555555555556
+Send-on-delta (1.0 eps),56,hum,6.5
+Send-on-delta (1.0 eps),57,hum,5.177777777777778
+Send-on-delta (1.0 eps),58,hum,9.144444444444444
+Send-on-delta (1.0 eps),59,hum,7.9222222222222225
+Send-on-delta (1.0 eps),60,hum,10.244444444444445
+Send-on-delta (1.0 eps),61,hum,7.155555555555555
+Send-on-delta (1.0 eps),62,hum,6.777777777777779
+Send-on-delta (1.0 eps),63,hum,8.88888888888889
+Send-on-delta (1.0 eps),64,hum,4.044444444444444
+Send-on-delta (1.0 eps),65,hum,6.466666666666667
+Send-on-delta (1.0 eps),66,hum,7.28888888888889
+Send-on-delta (1.0 eps),67,hum,4.0
+Send-on-delta (1.0 eps),68,hum,7.2666666666666675
+Send-on-delta (1.0 eps),69,hum,6.800000000000001
+Send-on-delta (1.0 eps),70,hum,7.211111111111111
+Send-on-delta (1.0 eps),71,hum,7.433333333333334
+Send-on-delta (1.0 eps),72,hum,4.633333333333333
+Send-on-delta (1.0 eps),73,hum,3.5333333333333337
+Send-on-delta (1.0 eps),74,hum,3.3666666666666663
+Send-on-delta (1.0 eps),75,hum,4.888888888888889
+Send-on-delta (1.0 eps),76,hum,4.2444444444444445
+Send-on-delta (1.0 eps),77,hum,6.555555555555556
+Send-on-delta (1.0 eps),78,hum,8.066666666666666
+Send-on-delta (1.0 eps),79,hum,6.988888888888889
+Send-on-delta (1.0 eps),80,light,8.955555555555556
+Send-on-delta (1.0 eps),81,light,7.033333333333333
+Send-on-delta (1.0 eps),82,light,8.155555555555557
+Send-on-delta (1.0 eps),83,light,8.088888888888889
+Send-on-delta (1.0 eps),84,light,8.855555555555556
+Send-on-delta (1.0 eps),85,light,5.655555555555555
+Send-on-delta (1.0 eps),86,light,12.955555555555556
+Send-on-delta (1.0 eps),87,light,7.233333333333333
+Send-on-delta (1.0 eps),88,light,8.433333333333334
+Send-on-delta (1.0 eps),89,light,6.788888888888889
+Send-on-delta (1.0 eps),90,light,6.944444444444445
+Send-on-delta (1.0 eps),91,light,3.844444444444445
+Send-on-delta (1.0 eps),92,light,7.7
+Send-on-delta (1.0 eps),93,light,8.71111111111111
+Send-on-delta (1.0 eps),94,light,7.177777777777777
+Send-on-delta (1.0 eps),95,light,8.7
+Send-on-delta (1.0 eps),96,light,6.577777777777778
+Send-on-delta (1.0 eps),97,light,7.988888888888888
+Send-on-delta (1.0 eps),98,light,12.18888888888889
+Send-on-delta (1.0 eps),99,light,7.877777777777778
+Send-on-delta (1.0 eps),100,light,9.755555555555556
+Send-on-delta (1.0 eps),101,light,6.544444444444444
+Send-on-delta (1.0 eps),102,light,6.6000000000000005
+Send-on-delta (1.0 eps),103,light,5.388888888888889
+Send-on-delta (1.0 eps),104,light,4.788888888888889
+Send-on-delta (1.0 eps),105,light,5.355555555555556
+Send-on-delta (1.0 eps),106,light,8.333333333333332
+Send-on-delta (1.0 eps),107,light,7.3999999999999995
+Send-on-delta (1.0 eps),108,light,14.911111111111111
+Send-on-delta (1.0 eps),109,light,7.355555555555555
+Send-on-delta (1.0 eps),110,light,20.822222222222223
+Send-on-delta (1.0 eps),111,light,7.777777777777778
+Send-on-delta (1.0 eps),112,light,8.655555555555555
+Send-on-delta (1.0 eps),113,light,6.0777777777777775
+Send-on-delta (1.0 eps),114,light,7.677777777777778
+Send-on-delta (1.0 eps),115,light,6.433333333333334
+Send-on-delta (1.0 eps),116,light,5.811111111111112
+Send-on-delta (1.0 eps),117,light,7.0777777777777775
+Send-on-delta (1.0 eps),118,light,6.388888888888888
+Send-on-delta (1.0 eps),119,light,8.766666666666667
+Dual-prediction DPS (1.0 eps),0,temp,5.8999999999999995
+Dual-prediction DPS (1.0 eps),1,temp,7.9222222222222225
+Dual-prediction DPS (1.0 eps),2,temp,6.2
+Dual-prediction DPS (1.0 eps),3,temp,4.811111111111111
+Dual-prediction DPS (1.0 eps),4,temp,4.9
+Dual-prediction DPS (1.0 eps),5,temp,2.677777777777778
+Dual-prediction DPS (1.0 eps),6,temp,8.088888888888889
+Dual-prediction DPS (1.0 eps),7,temp,5.555555555555555
+Dual-prediction DPS (1.0 eps),8,temp,5.800000000000001
+Dual-prediction DPS (1.0 eps),9,temp,5.0
+Dual-prediction DPS (1.0 eps),10,temp,4.311111111111112
+Dual-prediction DPS (1.0 eps),11,temp,1.3777777777777778
+Dual-prediction DPS (1.0 eps),12,temp,10.733333333333334
+Dual-prediction DPS (1.0 eps),13,temp,2.8555555555555556
+Dual-prediction DPS (1.0 eps),14,temp,4.933333333333334
+Dual-prediction DPS (1.0 eps),15,temp,7.5
+Dual-prediction DPS (1.0 eps),16,temp,6.9222222222222225
+Dual-prediction DPS (1.0 eps),17,temp,4.0888888888888895
+Dual-prediction DPS (1.0 eps),18,temp,8.333333333333332
+Dual-prediction DPS (1.0 eps),19,temp,7.011111111111111
+Dual-prediction DPS (1.0 eps),20,temp,8.055555555555555
+Dual-prediction DPS (1.0 eps),21,temp,6.344444444444444
+Dual-prediction DPS (1.0 eps),22,temp,5.411111111111111
+Dual-prediction DPS (1.0 eps),23,temp,9.355555555555556
+Dual-prediction DPS (1.0 eps),24,temp,4.155555555555555
+Dual-prediction DPS (1.0 eps),25,temp,5.5
+Dual-prediction DPS (1.0 eps),26,temp,8.522222222222222
+Dual-prediction DPS (1.0 eps),27,temp,3.711111111111111
+Dual-prediction DPS (1.0 eps),28,temp,7.022222222222223
+Dual-prediction DPS (1.0 eps),29,temp,7.000000000000001
+Dual-prediction DPS (1.0 eps),30,temp,5.566666666666667
+Dual-prediction DPS (1.0 eps),31,temp,6.777777777777779
+Dual-prediction DPS (1.0 eps),32,temp,5.711111111111111
+Dual-prediction DPS (1.0 eps),33,temp,3.8555555555555556
+Dual-prediction DPS (1.0 eps),34,temp,5.1
+Dual-prediction DPS (1.0 eps),35,temp,3.5444444444444443
+Dual-prediction DPS (1.0 eps),36,temp,4.588888888888889
+Dual-prediction DPS (1.0 eps),37,temp,7.566666666666666
+Dual-prediction DPS (1.0 eps),38,temp,5.122222222222223
+Dual-prediction DPS (1.0 eps),39,temp,5.311111111111111
+Dual-prediction DPS (1.0 eps),40,hum,6.7444444444444445
+Dual-prediction DPS (1.0 eps),41,hum,8.011111111111111
+Dual-prediction DPS (1.0 eps),42,hum,6.522222222222222
+Dual-prediction DPS (1.0 eps),43,hum,3.7555555555555555
+Dual-prediction DPS (1.0 eps),44,hum,4.055555555555555
+Dual-prediction DPS (1.0 eps),45,hum,2.1333333333333333
+Dual-prediction DPS (1.0 eps),46,hum,4.888888888888889
+Dual-prediction DPS (1.0 eps),47,hum,5.2
+Dual-prediction DPS (1.0 eps),48,hum,4.855555555555555
+Dual-prediction DPS (1.0 eps),49,hum,4.655555555555556
+Dual-prediction DPS (1.0 eps),50,hum,3.344444444444444
+Dual-prediction DPS (1.0 eps),51,hum,0.6333333333333333
+Dual-prediction DPS (1.0 eps),52,hum,3.733333333333334
+Dual-prediction DPS (1.0 eps),53,hum,3.033333333333333
+Dual-prediction DPS (1.0 eps),54,hum,4.144444444444444
+Dual-prediction DPS (1.0 eps),55,hum,7.28888888888889
+Dual-prediction DPS (1.0 eps),56,hum,5.733333333333333
+Dual-prediction DPS (1.0 eps),57,hum,3.3777777777777773
+Dual-prediction DPS (1.0 eps),58,hum,7.888888888888888
+Dual-prediction DPS (1.0 eps),59,hum,7.777777777777778
+Dual-prediction DPS (1.0 eps),60,hum,10.411111111111111
+Dual-prediction DPS (1.0 eps),61,hum,5.388888888888889
+Dual-prediction DPS (1.0 eps),62,hum,6.011111111111111
+Dual-prediction DPS (1.0 eps),63,hum,8.166666666666666
+Dual-prediction DPS (1.0 eps),64,hum,3.033333333333333
+Dual-prediction DPS (1.0 eps),65,hum,4.733333333333333
+Dual-prediction DPS (1.0 eps),66,hum,8.088888888888889
+Dual-prediction DPS (1.0 eps),67,hum,5.044444444444444
+Dual-prediction DPS (1.0 eps),68,hum,6.466666666666667
+Dual-prediction DPS (1.0 eps),69,hum,6.866666666666667
+Dual-prediction DPS (1.0 eps),70,hum,7.711111111111111
+Dual-prediction DPS (1.0 eps),71,hum,9.0
+Dual-prediction DPS (1.0 eps),72,hum,4.111111111111112
+Dual-prediction DPS (1.0 eps),73,hum,3.833333333333333
+Dual-prediction DPS (1.0 eps),74,hum,3.0666666666666664
+Dual-prediction DPS (1.0 eps),75,hum,2.811111111111111
+Dual-prediction DPS (1.0 eps),76,hum,4.555555555555555
+Dual-prediction DPS (1.0 eps),77,hum,7.155555555555555
+Dual-prediction DPS (1.0 eps),78,hum,4.711111111111111
+Dual-prediction DPS (1.0 eps),79,hum,5.777777777777778
+Dual-prediction DPS (1.0 eps),80,light,7.333333333333333
+Dual-prediction DPS (1.0 eps),81,light,7.733333333333333
+Dual-prediction DPS (1.0 eps),82,light,6.977777777777777
+Dual-prediction DPS (1.0 eps),83,light,6.533333333333332
+Dual-prediction DPS (1.0 eps),84,light,6.166666666666667
+Dual-prediction DPS (1.0 eps),85,light,6.044444444444444
+Dual-prediction DPS (1.0 eps),86,light,13.900000000000002
+Dual-prediction DPS (1.0 eps),87,light,6.611111111111111
+Dual-prediction DPS (1.0 eps),88,light,12.0
+Dual-prediction DPS (1.0 eps),89,light,1.3111111111111111
+Dual-prediction DPS (1.0 eps),90,light,5.855555555555555
+Dual-prediction DPS (1.0 eps),91,light,3.155555555555556
+Dual-prediction DPS (1.0 eps),92,light,5.766666666666667
+Dual-prediction DPS (1.0 eps),93,light,9.122222222222222
+Dual-prediction DPS (1.0 eps),94,light,7.222222222222221
+Dual-prediction DPS (1.0 eps),95,light,7.433333333333334
+Dual-prediction DPS (1.0 eps),96,light,6.433333333333334
+Dual-prediction DPS (1.0 eps),97,light,5.688888888888889
+Dual-prediction DPS (1.0 eps),98,light,8.411111111111111
+Dual-prediction DPS (1.0 eps),99,light,7.055555555555555
+Dual-prediction DPS (1.0 eps),100,light,9.733333333333333
+Dual-prediction DPS (1.0 eps),101,light,6.688888888888888
+Dual-prediction DPS (1.0 eps),102,light,5.355555555555556
+Dual-prediction DPS (1.0 eps),103,light,4.944444444444445
+Dual-prediction DPS (1.0 eps),104,light,3.5444444444444443
+Dual-prediction DPS (1.0 eps),105,light,3.888888888888889
+Dual-prediction DPS (1.0 eps),106,light,7.9
+Dual-prediction DPS (1.0 eps),107,light,7.011111111111111
+Dual-prediction DPS (1.0 eps),108,light,7.411111111111111
+Dual-prediction DPS (1.0 eps),109,light,6.822222222222223
+Dual-prediction DPS (1.0 eps),110,light,10.5
+Dual-prediction DPS (1.0 eps),111,light,6.488888888888889
+Dual-prediction DPS (1.0 eps),112,light,5.5
+Dual-prediction DPS (1.0 eps),113,light,4.477777777777778
+Dual-prediction DPS (1.0 eps),114,light,3.4111111111111114
+Dual-prediction DPS (1.0 eps),115,light,3.888888888888889
+Dual-prediction DPS (1.0 eps),116,light,5.766666666666667
+Dual-prediction DPS (1.0 eps),117,light,6.211111111111111
+Dual-prediction DPS (1.0 eps),118,light,6.133333333333333
+Dual-prediction DPS (1.0 eps),119,light,7.477777777777778
+Congestion-adaptive DPS,0,temp,5.0777777777777775
+Congestion-adaptive DPS,1,temp,7.188888888888889
+Congestion-adaptive DPS,2,temp,5.911111111111111
+Congestion-adaptive DPS,3,temp,4.166666666666666
+Congestion-adaptive DPS,4,temp,3.7777777777777777
+Congestion-adaptive DPS,5,temp,2.7777777777777777
+Congestion-adaptive DPS,6,temp,3.6333333333333337
+Congestion-adaptive DPS,7,temp,4.833333333333333
+Congestion-adaptive DPS,8,temp,3.3000000000000003
+Congestion-adaptive DPS,9,temp,2.511111111111111
+Congestion-adaptive DPS,10,temp,2.722222222222222
+Congestion-adaptive DPS,11,temp,0.6666666666666667
+Congestion-adaptive DPS,12,temp,3.2222222222222223
+Congestion-adaptive DPS,13,temp,3.0555555555555554
+Congestion-adaptive DPS,14,temp,2.2333333333333334
+Congestion-adaptive DPS,15,temp,6.288888888888888
+Congestion-adaptive DPS,16,temp,5.855555555555555
+Congestion-adaptive DPS,17,temp,2.977777777777778
+Congestion-adaptive DPS,18,temp,7.377777777777777
+Congestion-adaptive DPS,19,temp,6.4222222222222225
+Congestion-adaptive DPS,20,temp,7.2555555555555555
+Congestion-adaptive DPS,21,temp,5.622222222222222
+Congestion-adaptive DPS,22,temp,5.955555555555556
+Congestion-adaptive DPS,23,temp,7.533333333333333
+Congestion-adaptive DPS,24,temp,2.8000000000000003
+Congestion-adaptive DPS,25,temp,4.377777777777777
+Congestion-adaptive DPS,26,temp,5.566666666666667
+Congestion-adaptive DPS,27,temp,3.4555555555555553
+Congestion-adaptive DPS,28,temp,5.555555555555555
+Congestion-adaptive DPS,29,temp,5.066666666666666
+Congestion-adaptive DPS,30,temp,5.477777777777778
+Congestion-adaptive DPS,31,temp,5.188888888888889
+Congestion-adaptive DPS,32,temp,3.5999999999999996
+Congestion-adaptive DPS,33,temp,3.177777777777778
+Congestion-adaptive DPS,34,temp,2.988888888888889
+Congestion-adaptive DPS,35,temp,3.155555555555556
+Congestion-adaptive DPS,36,temp,2.2111111111111112
+Congestion-adaptive DPS,37,temp,6.1
+Congestion-adaptive DPS,38,temp,3.6555555555555554
+Congestion-adaptive DPS,39,temp,3.2444444444444445
+Congestion-adaptive DPS,40,hum,5.233333333333333
+Congestion-adaptive DPS,41,hum,7.088888888888889
+Congestion-adaptive DPS,42,hum,5.666666666666666
+Congestion-adaptive DPS,43,hum,2.2666666666666666
+Congestion-adaptive DPS,44,hum,3.1222222222222222
+Congestion-adaptive DPS,45,hum,2.788888888888889
+Congestion-adaptive DPS,46,hum,2.677777777777778
+Congestion-adaptive DPS,47,hum,4.655555555555556
+Congestion-adaptive DPS,48,hum,3.0444444444444443
+Congestion-adaptive DPS,49,hum,2.933333333333333
+Congestion-adaptive DPS,50,hum,3.2222222222222223
+Congestion-adaptive DPS,51,hum,0.4333333333333333
+Congestion-adaptive DPS,52,hum,2.611111111111111
+Congestion-adaptive DPS,53,hum,2.9555555555555557
+Congestion-adaptive DPS,54,hum,4.3999999999999995
+Congestion-adaptive DPS,55,hum,5.688888888888889
+Congestion-adaptive DPS,56,hum,5.666666666666666
+Congestion-adaptive DPS,57,hum,2.788888888888889
+Congestion-adaptive DPS,58,hum,7.477777777777778
+Congestion-adaptive DPS,59,hum,6.688888888888888
+Congestion-adaptive DPS,60,hum,7.811111111111112
+Congestion-adaptive DPS,61,hum,5.3
+Congestion-adaptive DPS,62,hum,4.788888888888889
+Congestion-adaptive DPS,63,hum,7.388888888888889
+Congestion-adaptive DPS,64,hum,3.5333333333333337
+Congestion-adaptive DPS,65,hum,4.511111111111111
+Congestion-adaptive DPS,66,hum,5.155555555555556
+Congestion-adaptive DPS,67,hum,2.7
+Congestion-adaptive DPS,68,hum,5.2444444444444445
+Congestion-adaptive DPS,69,hum,5.055555555555555
+Congestion-adaptive DPS,70,hum,5.866666666666666
+Congestion-adaptive DPS,71,hum,4.766666666666667
+Congestion-adaptive DPS,72,hum,3.4222222222222225
+Congestion-adaptive DPS,73,hum,2.2222222222222223
+Congestion-adaptive DPS,74,hum,1.988888888888889
+Congestion-adaptive DPS,75,hum,2.911111111111111
+Congestion-adaptive DPS,76,hum,2.111111111111111
+Congestion-adaptive DPS,77,hum,5.477777777777778
+Congestion-adaptive DPS,78,hum,4.533333333333333
+Congestion-adaptive DPS,79,hum,5.377777777777778
+Congestion-adaptive DPS,80,light,6.4222222222222225
+Congestion-adaptive DPS,81,light,6.0777777777777775
+Congestion-adaptive DPS,82,light,6.333333333333334
+Congestion-adaptive DPS,83,light,5.21111111111111
+Congestion-adaptive DPS,84,light,5.2
+Congestion-adaptive DPS,85,light,4.977777777777778
+Congestion-adaptive DPS,86,light,2.988888888888889
+Congestion-adaptive DPS,87,light,5.522222222222222
+Congestion-adaptive DPS,88,light,5.555555555555555
+Congestion-adaptive DPS,89,light,1.1222222222222222
+Congestion-adaptive DPS,90,light,5.044444444444444
+Congestion-adaptive DPS,91,light,2.511111111111111
+Congestion-adaptive DPS,92,light,4.7555555555555555
+Congestion-adaptive DPS,93,light,6.433333333333334
+Congestion-adaptive DPS,94,light,5.055555555555555
+Congestion-adaptive DPS,95,light,6.766666666666667
+Congestion-adaptive DPS,96,light,5.222222222222222
+Congestion-adaptive DPS,97,light,4.377777777777777
+Congestion-adaptive DPS,98,light,5.544444444444444
+Congestion-adaptive DPS,99,light,6.066666666666666
+Congestion-adaptive DPS,100,light,8.866666666666667
+Congestion-adaptive DPS,101,light,5.155555555555556
+Congestion-adaptive DPS,102,light,5.033333333333333
+Congestion-adaptive DPS,103,light,4.811111111111111
+Congestion-adaptive DPS,104,light,2.611111111111111
+Congestion-adaptive DPS,105,light,3.3000000000000003
+Congestion-adaptive DPS,106,light,6.655555555555556
+Congestion-adaptive DPS,107,light,4.733333333333333
+Congestion-adaptive DPS,108,light,5.611111111111111
+Congestion-adaptive DPS,109,light,6.288888888888888
+Congestion-adaptive DPS,110,light,5.933333333333334
+Congestion-adaptive DPS,111,light,5.533333333333333
+Congestion-adaptive DPS,112,light,4.733333333333333
+Congestion-adaptive DPS,113,light,3.844444444444445
+Congestion-adaptive DPS,114,light,1.9
+Congestion-adaptive DPS,115,light,3.5444444444444443
+Congestion-adaptive DPS,116,light,4.0
+Congestion-adaptive DPS,117,light,4.9
+Congestion-adaptive DPS,118,light,5.21111111111111
+Congestion-adaptive DPS,119,light,6.066666666666666
+DQN-ref (published setting),0,temp,6.800000000000002
+DQN-ref (published setting),1,temp,8.980000000000002
+DQN-ref (published setting),2,temp,7.921111111111112
+DQN-ref (published setting),3,temp,4.163333333333333
+DQN-ref (published setting),4,temp,5.243333333333333
+DQN-ref (published setting),5,temp,2.8688888888888884
+DQN-ref (published setting),6,temp,5.387777777777777
+DQN-ref (published setting),7,temp,6.228888888888888
+DQN-ref (published setting),8,temp,4.214444444444444
+DQN-ref (published setting),9,temp,3.0911111111111103
+DQN-ref (published setting),10,temp,3.9455555555555555
+DQN-ref (published setting),11,temp,2.7455555555555557
+DQN-ref (published setting),12,temp,3.2088888888888887
+DQN-ref (published setting),13,temp,3.8588888888888886
+DQN-ref (published setting),14,temp,2.5100000000000002
+DQN-ref (published setting),15,temp,7.485555555555553
+DQN-ref (published setting),16,temp,6.72
+DQN-ref (published setting),17,temp,4.3822222222222225
+DQN-ref (published setting),18,temp,8.24777777777778
+DQN-ref (published setting),19,temp,7.833333333333334
+DQN-ref (published setting),20,temp,8.848888888888888
+DQN-ref (published setting),21,temp,6.737777777777778
+DQN-ref (published setting),22,temp,5.735555555555556
+DQN-ref (published setting),23,temp,10.607777777777779
+DQN-ref (published setting),24,temp,4.895555555555556
+DQN-ref (published setting),25,temp,7.518888888888889
+DQN-ref (published setting),26,temp,7.4622222222222225
+DQN-ref (published setting),27,temp,5.594444444444444
+DQN-ref (published setting),28,temp,6.746666666666666
+DQN-ref (published setting),29,temp,6.495555555555556
+DQN-ref (published setting),30,temp,6.727777777777779
+DQN-ref (published setting),31,temp,7.395555555555557
+DQN-ref (published setting),32,temp,6.518888888888889
+DQN-ref (published setting),33,temp,4.473333333333334
+DQN-ref (published setting),34,temp,3.381111111111111
+DQN-ref (published setting),35,temp,4.445555555555555
+DQN-ref (published setting),36,temp,3.4777777777777783
+DQN-ref (published setting),37,temp,7.1866666666666665
+DQN-ref (published setting),38,temp,5.485555555555557
+DQN-ref (published setting),39,temp,3.6777777777777776
+DQN-ref (published setting),40,hum,6.505555555555556
+DQN-ref (published setting),41,hum,8.36111111111111
+DQN-ref (published setting),42,hum,7.167777777777778
+DQN-ref (published setting),43,hum,3.9522222222222223
+DQN-ref (published setting),44,hum,5.1033333333333335
+DQN-ref (published setting),45,hum,2.882222222222222
+DQN-ref (published setting),46,hum,5.567777777777777
+DQN-ref (published setting),47,hum,5.944444444444443
+DQN-ref (published setting),48,hum,4.448888888888888
+DQN-ref (published setting),49,hum,4.53
+DQN-ref (published setting),50,hum,3.487777777777777
+DQN-ref (published setting),51,hum,1.178888888888889
+DQN-ref (published setting),52,hum,2.6611111111111114
+DQN-ref (published setting),53,hum,3.4633333333333334
+DQN-ref (published setting),54,hum,1.9677777777777776
+DQN-ref (published setting),55,hum,6.575555555555557
+DQN-ref (published setting),56,hum,6.631111111111113
+DQN-ref (published setting),57,hum,3.7388888888888894
+DQN-ref (published setting),58,hum,8.505555555555558
+DQN-ref (published setting),59,hum,8.454444444444444
+DQN-ref (published setting),60,hum,9.44111111111111
+DQN-ref (published setting),61,hum,6.975555555555554
+DQN-ref (published setting),62,hum,6.698888888888888
+DQN-ref (published setting),63,hum,10.221111111111112
+DQN-ref (published setting),64,hum,4.608888888888889
+DQN-ref (published setting),65,hum,7.874444444444445
+DQN-ref (published setting),66,hum,7.276666666666666
+DQN-ref (published setting),67,hum,4.548888888888889
+DQN-ref (published setting),68,hum,7.3244444444444445
+DQN-ref (published setting),69,hum,6.80111111111111
+DQN-ref (published setting),70,hum,7.809999999999999
+DQN-ref (published setting),71,hum,7.217777777777777
+DQN-ref (published setting),72,hum,5.312222222222222
+DQN-ref (published setting),73,hum,4.4222222222222225
+DQN-ref (published setting),74,hum,3.576666666666667
+DQN-ref (published setting),75,hum,4.377777777777778
+DQN-ref (published setting),76,hum,3.5822222222222213
+DQN-ref (published setting),77,hum,6.989999999999999
+DQN-ref (published setting),78,hum,5.452222222222222
+DQN-ref (published setting),79,hum,6.9
+DQN-ref (published setting),80,light,15.090000000000003
+DQN-ref (published setting),81,light,10.751111111111111
+DQN-ref (published setting),82,light,13.488888888888889
+DQN-ref (published setting),83,light,11.35
+DQN-ref (published setting),84,light,11.39
+DQN-ref (published setting),85,light,11.47777777777778
+DQN-ref (published setting),86,light,18.19
+DQN-ref (published setting),87,light,12.24888888888889
+DQN-ref (published setting),88,light,12.44888888888889
+DQN-ref (published setting),89,light,8.09111111111111
+DQN-ref (published setting),90,light,12.724444444444444
+DQN-ref (published setting),91,light,8.85888888888889
+DQN-ref (published setting),92,light,13.086666666666666
+DQN-ref (published setting),93,light,12.540000000000001
+DQN-ref (published setting),94,light,13.786666666666667
+DQN-ref (published setting),95,light,13.114444444444445
+DQN-ref (published setting),96,light,11.213333333333333
+DQN-ref (published setting),97,light,11.196666666666665
+DQN-ref (published setting),98,light,15.33777777777778
+DQN-ref (published setting),99,light,12.290000000000001
+DQN-ref (published setting),100,light,15.313333333333334
+DQN-ref (published setting),101,light,11.192222222222222
+DQN-ref (published setting),102,light,12.027777777777779
+DQN-ref (published setting),103,light,10.989999999999997
+DQN-ref (published setting),104,light,16.226666666666663
+DQN-ref (published setting),105,light,8.961111111111112
+DQN-ref (published setting),106,light,13.700000000000001
+DQN-ref (published setting),107,light,11.042222222222223
+DQN-ref (published setting),108,light,11.971111111111114
+DQN-ref (published setting),109,light,11.469999999999999
+DQN-ref (published setting),110,light,12.809999999999999
+DQN-ref (published setting),111,light,10.503333333333334
+DQN-ref (published setting),112,light,10.45
+DQN-ref (published setting),113,light,8.383333333333335
+DQN-ref (published setting),114,light,4.782222222222223
+DQN-ref (published setting),115,light,13.114444444444445
+DQN-ref (published setting),116,light,7.594444444444445
+DQN-ref (published setting),117,light,11.416666666666666
+DQN-ref (published setting),118,light,11.34111111111111
+DQN-ref (published setting),119,light,12.821111111111112
+DQN-ref (retrained shared),0,temp,4.811111111111111
+DQN-ref (retrained shared),1,temp,6.8966666666666665
+DQN-ref (retrained shared),2,temp,5.964444444444444
+DQN-ref (retrained shared),3,temp,3.2399999999999998
+DQN-ref (retrained shared),4,temp,4.176666666666666
+DQN-ref (retrained shared),5,temp,2.7611111111111106
+DQN-ref (retrained shared),6,temp,4.018888888888888
+DQN-ref (retrained shared),7,temp,4.24
+DQN-ref (retrained shared),8,temp,2.9700000000000006
+DQN-ref (retrained shared),9,temp,2.094444444444444
+DQN-ref (retrained shared),10,temp,2.3377777777777777
+DQN-ref (retrained shared),11,temp,2.017777777777778
+DQN-ref (retrained shared),12,temp,2.128888888888889
+DQN-ref (retrained shared),13,temp,2.422222222222222
+DQN-ref (retrained shared),14,temp,3.348888888888889
+DQN-ref (retrained shared),15,temp,5.688888888888889
+DQN-ref (retrained shared),16,temp,5.522222222222221
+DQN-ref (retrained shared),17,temp,3.047777777777778
+DQN-ref (retrained shared),18,temp,7.384444444444443
+DQN-ref (retrained shared),19,temp,6.423333333333334
+DQN-ref (retrained shared),20,temp,7.173333333333335
+DQN-ref (retrained shared),21,temp,5.378888888888889
+DQN-ref (retrained shared),22,temp,4.313333333333333
+DQN-ref (retrained shared),23,temp,7.047777777777778
+DQN-ref (retrained shared),24,temp,2.9700000000000006
+DQN-ref (retrained shared),25,temp,4.9399999999999995
+DQN-ref (retrained shared),26,temp,4.70111111111111
+DQN-ref (retrained shared),27,temp,3.4833333333333334
+DQN-ref (retrained shared),28,temp,5.187777777777778
+DQN-ref (retrained shared),29,temp,4.85111111111111
+DQN-ref (retrained shared),30,temp,5.123333333333333
+DQN-ref (retrained shared),31,temp,4.881111111111111
+DQN-ref (retrained shared),32,temp,4.163333333333333
+DQN-ref (retrained shared),33,temp,3.378888888888889
+DQN-ref (retrained shared),34,temp,2.954444444444444
+DQN-ref (retrained shared),35,temp,3.036666666666666
+DQN-ref (retrained shared),36,temp,2.7222222222222223
+DQN-ref (retrained shared),37,temp,5.21111111111111
+DQN-ref (retrained shared),38,temp,3.8388888888888895
+DQN-ref (retrained shared),39,temp,3.475555555555556
+DQN-ref (retrained shared),40,hum,4.3
+DQN-ref (retrained shared),41,hum,6.437777777777779
+DQN-ref (retrained shared),42,hum,5.443333333333333
+DQN-ref (retrained shared),43,hum,2.9266666666666663
+DQN-ref (retrained shared),44,hum,3.3044444444444445
+DQN-ref (retrained shared),45,hum,2.262222222222223
+DQN-ref (retrained shared),46,hum,3.4077777777777776
+DQN-ref (retrained shared),47,hum,4.203333333333333
+DQN-ref (retrained shared),48,hum,2.9244444444444446
+DQN-ref (retrained shared),49,hum,2.96
+DQN-ref (retrained shared),50,hum,2.3388888888888895
+DQN-ref (retrained shared),51,hum,0.6444444444444445
+DQN-ref (retrained shared),52,hum,2.0
+DQN-ref (retrained shared),53,hum,2.0033333333333334
+DQN-ref (retrained shared),54,hum,1.5633333333333337
+DQN-ref (retrained shared),55,hum,4.7844444444444445
+DQN-ref (retrained shared),56,hum,5.035555555555556
+DQN-ref (retrained shared),57,hum,2.174444444444444
+DQN-ref (retrained shared),58,hum,6.4799999999999995
+DQN-ref (retrained shared),59,hum,6.028888888888888
+DQN-ref (retrained shared),60,hum,6.8133333333333335
+DQN-ref (retrained shared),61,hum,4.8388888888888895
+DQN-ref (retrained shared),62,hum,4.576666666666666
+DQN-ref (retrained shared),63,hum,6.844444444444445
+DQN-ref (retrained shared),64,hum,3.3466666666666667
+DQN-ref (retrained shared),65,hum,4.834444444444444
+DQN-ref (retrained shared),66,hum,4.5600000000000005
+DQN-ref (retrained shared),67,hum,3.367777777777777
+DQN-ref (retrained shared),68,hum,5.294444444444444
+DQN-ref (retrained shared),69,hum,5.011111111111112
+DQN-ref (retrained shared),70,hum,5.783333333333333
+DQN-ref (retrained shared),71,hum,4.811111111111112
+DQN-ref (retrained shared),72,hum,3.6855555555555557
+DQN-ref (retrained shared),73,hum,3.4811111111111113
+DQN-ref (retrained shared),74,hum,3.1455555555555557
+DQN-ref (retrained shared),75,hum,3.5577777777777784
+DQN-ref (retrained shared),76,hum,3.4811111111111113
+DQN-ref (retrained shared),77,hum,4.9399999999999995
+DQN-ref (retrained shared),78,hum,4.015555555555555
+DQN-ref (retrained shared),79,hum,4.625555555555556
+DQN-ref (retrained shared),80,light,11.116666666666667
+DQN-ref (retrained shared),81,light,7.747777777777778
+DQN-ref (retrained shared),82,light,9.884444444444444
+DQN-ref (retrained shared),83,light,7.815555555555556
+DQN-ref (retrained shared),84,light,6.933333333333333
+DQN-ref (retrained shared),85,light,6.984444444444445
+DQN-ref (retrained shared),86,light,9.107777777777779
+DQN-ref (retrained shared),87,light,8.376666666666665
+DQN-ref (retrained shared),88,light,8.97
+DQN-ref (retrained shared),89,light,5.169999999999999
+DQN-ref (retrained shared),90,light,8.315555555555555
+DQN-ref (retrained shared),91,light,5.5488888888888885
+DQN-ref (retrained shared),92,light,7.3166666666666655
+DQN-ref (retrained shared),93,light,8.404444444444445
+DQN-ref (retrained shared),94,light,9.77
+DQN-ref (retrained shared),95,light,9.845555555555556
+DQN-ref (retrained shared),96,light,7.866666666666668
+DQN-ref (retrained shared),97,light,7.623333333333333
+DQN-ref (retrained shared),98,light,10.786666666666667
+DQN-ref (retrained shared),99,light,9.225555555555557
+DQN-ref (retrained shared),100,light,13.82888888888889
+DQN-ref (retrained shared),101,light,7.84222222222222
+DQN-ref (retrained shared),102,light,8.1
+DQN-ref (retrained shared),103,light,6.951111111111111
+DQN-ref (retrained shared),104,light,8.803333333333333
+DQN-ref (retrained shared),105,light,6.725555555555554
+DQN-ref (retrained shared),106,light,9.79888888888889
+DQN-ref (retrained shared),107,light,7.895555555555557
+DQN-ref (retrained shared),108,light,8.283333333333335
+DQN-ref (retrained shared),109,light,8.365555555555556
+DQN-ref (retrained shared),110,light,8.042222222222222
+DQN-ref (retrained shared),111,light,7.341111111111111
+DQN-ref (retrained shared),112,light,7.432222222222222
+DQN-ref (retrained shared),113,light,5.536666666666666
+DQN-ref (retrained shared),114,light,2.703333333333333
+DQN-ref (retrained shared),115,light,7.582222222222222
+DQN-ref (retrained shared),116,light,4.756666666666666
+DQN-ref (retrained shared),117,light,7.836666666666667
+DQN-ref (retrained shared),118,light,7.568888888888889
+DQN-ref (retrained shared),119,light,8.984444444444444
+Proposed (A+B+C),0,temp,1.9811111111111108
+Proposed (A+B+C),1,temp,3.818888888888888
+Proposed (A+B+C),2,temp,2.44
+Proposed (A+B+C),3,temp,0.6255555555555556
+Proposed (A+B+C),4,temp,0.9766666666666667
+Proposed (A+B+C),5,temp,0.5455555555555556
+Proposed (A+B+C),6,temp,1.318888888888889
+Proposed (A+B+C),7,temp,1.6944444444444446
+Proposed (A+B+C),8,temp,1.342222222222222
+Proposed (A+B+C),9,temp,0.5155555555555555
+Proposed (A+B+C),10,temp,0.5233333333333334
+Proposed (A+B+C),11,temp,0.7244444444444444
+Proposed (A+B+C),12,temp,0.4666666666666666
+Proposed (A+B+C),13,temp,0.47111111111111115
+Proposed (A+B+C),14,temp,0.5411111111111111
+Proposed (A+B+C),15,temp,2.5444444444444447
+Proposed (A+B+C),16,temp,2.732222222222222
+Proposed (A+B+C),17,temp,1.1888888888888889
+Proposed (A+B+C),18,temp,4.0233333333333325
+Proposed (A+B+C),19,temp,3.3977777777777773
+Proposed (A+B+C),20,temp,3.598888888888889
+Proposed (A+B+C),21,temp,2.374444444444445
+Proposed (A+B+C),22,temp,2.1277777777777778
+Proposed (A+B+C),23,temp,4.681111111111112
+Proposed (A+B+C),24,temp,0.7433333333333334
+Proposed (A+B+C),25,temp,1.8433333333333337
+Proposed (A+B+C),26,temp,2.7155555555555555
+Proposed (A+B+C),27,temp,0.6833333333333332
+Proposed (A+B+C),28,temp,2.523333333333334
+Proposed (A+B+C),29,temp,2.04
+Proposed (A+B+C),30,temp,2.2333333333333334
+Proposed (A+B+C),31,temp,2.347777777777778
+Proposed (A+B+C),32,temp,1.48
+Proposed (A+B+C),33,temp,1.0422222222222222
+Proposed (A+B+C),34,temp,0.6777777777777777
+Proposed (A+B+C),35,temp,1.116666666666667
+Proposed (A+B+C),36,temp,0.8255555555555554
+Proposed (A+B+C),37,temp,2.3200000000000007
+Proposed (A+B+C),38,temp,1.8400000000000003
+Proposed (A+B+C),39,temp,1.0344444444444445
+Proposed (A+B+C),40,hum,2.3244444444444445
+Proposed (A+B+C),41,hum,3.938888888888888
+Proposed (A+B+C),42,hum,2.4877777777777776
+Proposed (A+B+C),43,hum,0.4677777777777778
+Proposed (A+B+C),44,hum,0.8266666666666667
+Proposed (A+B+C),45,hum,0.3888888888888889
+Proposed (A+B+C),46,hum,1.3355555555555556
+Proposed (A+B+C),47,hum,1.7555555555555553
+Proposed (A+B+C),48,hum,1.4377777777777778
+Proposed (A+B+C),49,hum,0.5366666666666667
+Proposed (A+B+C),50,hum,0.4355555555555556
+Proposed (A+B+C),51,hum,0.23888888888888887
+Proposed (A+B+C),52,hum,0.40444444444444433
+Proposed (A+B+C),53,hum,0.38555555555555554
+Proposed (A+B+C),54,hum,0.48333333333333334
+Proposed (A+B+C),55,hum,2.6522222222222216
+Proposed (A+B+C),56,hum,3.1288888888888886
+Proposed (A+B+C),57,hum,1.1377777777777778
+Proposed (A+B+C),58,hum,4.633333333333334
+Proposed (A+B+C),59,hum,3.757777777777778
+Proposed (A+B+C),60,hum,4.394444444444444
+Proposed (A+B+C),61,hum,2.7866666666666666
+Proposed (A+B+C),62,hum,2.5011111111111113
+Proposed (A+B+C),63,hum,4.174444444444445
+Proposed (A+B+C),64,hum,0.4944444444444444
+Proposed (A+B+C),65,hum,1.967777777777778
+Proposed (A+B+C),66,hum,2.2155555555555555
+Proposed (A+B+C),67,hum,0.4655555555555555
+Proposed (A+B+C),68,hum,2.674444444444445
+Proposed (A+B+C),69,hum,2.2766666666666664
+Proposed (A+B+C),70,hum,2.8144444444444443
+Proposed (A+B+C),71,hum,2.134444444444444
+Proposed (A+B+C),72,hum,1.2722222222222224
+Proposed (A+B+C),73,hum,0.8633333333333335
+Proposed (A+B+C),74,hum,0.4955555555555555
+Proposed (A+B+C),75,hum,0.7533333333333334
+Proposed (A+B+C),76,hum,0.5644444444444443
+Proposed (A+B+C),77,hum,2.152222222222222
+Proposed (A+B+C),78,hum,1.5666666666666667
+Proposed (A+B+C),79,hum,2.248888888888889
+Proposed (A+B+C),80,light,4.640000000000001
+Proposed (A+B+C),81,light,3.73
+Proposed (A+B+C),82,light,3.292222222222222
+Proposed (A+B+C),83,light,1.8088888888888888
+Proposed (A+B+C),84,light,1.5788888888888888
+Proposed (A+B+C),85,light,1.0044444444444447
+Proposed (A+B+C),86,light,1.5366666666666666
+Proposed (A+B+C),87,light,2.4755555555555553
+Proposed (A+B+C),88,light,3.338888888888889
+Proposed (A+B+C),89,light,0.5755555555555556
+Proposed (A+B+C),90,light,1.9400000000000004
+Proposed (A+B+C),91,light,2.325555555555556
+Proposed (A+B+C),92,light,1.3955555555555554
+Proposed (A+B+C),93,light,2.5577777777777775
+Proposed (A+B+C),94,light,3.4188888888888895
+Proposed (A+B+C),95,light,3.9544444444444444
+Proposed (A+B+C),96,light,3.4555555555555553
+Proposed (A+B+C),97,light,2.455555555555556
+Proposed (A+B+C),98,light,3.4355555555555557
+Proposed (A+B+C),99,light,4.628888888888889
+Proposed (A+B+C),100,light,8.200000000000001
+Proposed (A+B+C),101,light,3.6877777777777774
+Proposed (A+B+C),102,light,3.5222222222222226
+Proposed (A+B+C),103,light,2.902222222222223
+Proposed (A+B+C),104,light,1.2544444444444445
+Proposed (A+B+C),105,light,1.7822222222222222
+Proposed (A+B+C),106,light,3.281111111111111
+Proposed (A+B+C),107,light,2.9088888888888893
+Proposed (A+B+C),108,light,3.36
+Proposed (A+B+C),109,light,3.3999999999999995
+Proposed (A+B+C),110,light,3.3166666666666664
+Proposed (A+B+C),111,light,2.8388888888888886
+Proposed (A+B+C),112,light,2.192222222222222
+Proposed (A+B+C),113,light,1.4822222222222219
+Proposed (A+B+C),114,light,0.7488888888888889
+Proposed (A+B+C),115,light,1.2322222222222223
+Proposed (A+B+C),116,light,1.24
+Proposed (A+B+C),117,light,2.8100000000000005
+Proposed (A+B+C),118,light,2.434444444444445
+Proposed (A+B+C),119,light,2.9988888888888887

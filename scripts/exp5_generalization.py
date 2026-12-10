@@ -9,6 +9,8 @@ Outputs: results/exp5_nab.csv, results/exp5_synthetic.csv
 """
 from common import *  # noqa: F401,F403
 
+SEEDS = SEEDS3   # 3 seeds for this experiment
+
 from dtsync.env import EnvCfg
 
 NAB_KW = dict(eps_frac=0.1)

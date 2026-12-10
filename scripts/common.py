@@ -25,11 +25,12 @@ RESULTS = os.path.join(ROOT, "results")
 MODELS = os.path.join(RESULTS, "models")
 os.makedirs(MODELS, exist_ok=True)
 
-SEEDS = [0, 1, 2]
+SEEDS = list(range(10))      # main Intel Lab experiments (exp3, exp4, exp6, exp7, exp8)
+SEEDS3 = SEEDS[:3]           # reproduction (exp1) and generalisation (exp5)
 PHI = 0.9
 TRAIN_SLOTS = 20000
 SLA_TARGET = 0.02            # 98 % of stream-time within tolerance
-CONGESTION_PRICE = 0.3
+CONGESTION_PRICE = 1.0         # chosen on the validation split (exp8 kappa sweep)
 
 IDEAL = ChannelCfg("ideal")
 SHARED = ChannelCfg("shared", capacity=12, buffer=96)

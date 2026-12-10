@@ -77,6 +77,10 @@ def main():
         cfg, obs = variant(A, B, C)
         for s in SEEDS:
             jobs.append(("dqn", tag_of(A, B, C), "intel", {}, cfg, obs, dqn_cfg(True), s))
+    # reference agent in its published setting (ideal delivery); seeds 0-2 are shared with exp1
+    ref_ideal = EnvCfg(predictor="zoh", channel=IDEAL, reward=RewardCfg("huang"))
+    for s in SEEDS:
+        jobs.append(("dqn", "ref_dqn_ideal", "intel", {}, ref_ideal, "huang", dqn_cfg(False), s))
     run_jobs(jobs, workers=8, log=log)
 
     rows, pareto, cal = [], [], {}
@@ -97,8 +101,6 @@ def main():
     log("heuristics done")
 
     # ---------------------------------------------------------------- reference DQN
-    while not all(os.path.exists(model_path("ref_dqn_ideal", s) + ".json") for s in SEEDS):
-        time.sleep(20)   # produced by exp1_reproduce.py
     ref_cfg = EnvCfg(predictor="zoh", channel=SHARED, reward=RewardCfg("huang"))
     for s in SEEDS:
         pol, info = load_agent("ref_dqn_ideal", s)
